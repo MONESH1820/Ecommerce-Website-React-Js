@@ -1,0 +1,60 @@
+
+
+.hero {
+  position: relative;
+  overflow: hidden;
+
+  /* background: linear-gradient(
+    to right,
+    #ff6ec4, 
+    #6c68da    
+  ); */
+
+  background: #ffafe2ff;
+
+ 
+}
+
+/* .hero .card-img-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;   
+  display: flex;
+  align-items: center;   
+  justify-content: flex-start; 
+  padding-left: 2rem;  
+  color: black;
+} */
+
+/* Home.css */
+
+.carousel-wrapper {
+  width: 80%;               /* adjust how wide you want it relative to screen */
+  max-width: 500px;         /* maximum width */
+  margin: 0 auto 2rem;       /* center horizontally, and some space below */
+}
+
+.carousel-slide {
+  /* you might want to center content inside slide */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;            /* fixed height for carousel slides */
+  overflow: hidden;
+}
+
+.carousel-img {
+  height: 100%;
+  width: auto;              /* maintain aspect ratio */
+  object-fit: cover;
+}
+
+/* Optional: style the dots/navigation */
+.carousel-container .react-multi-carousel-dot-list {
+  bottom: -20px;
+}
+
+
+

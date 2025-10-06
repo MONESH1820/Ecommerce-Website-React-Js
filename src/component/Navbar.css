@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+*{
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+}
+
+.navbar .navbar-nav .nav-item {
+  position: relative;
+}
+
+.navbar .navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s, left 0.3s;
+}
+
+.navbar .navbar-nav .nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}.navbar.custom-navbar {
+  padding-top: 4px;        /* adjust these */
+  padding-bottom: 4px;
+  min-height: 40px;        /* ensure it's not too small */
+}
+
+.navbar.custom-navbar .navbar-brand {
+  padding-top: 0;
+  padding-bottom: 0;
+  line-height: 40px;  
+  color: black;  
+  font-family:Verdana, Geneva, Tahoma, sans-serif; /* so brand text/logo aligns vertically */
+}
+
+.navbar.custom-navbar .nav-link {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+custom-navbar {
+  padding-top: 5px;        /* reduce top padding */
+  padding-bottom: 5px;     /* reduce bottom padding */
+  min-height: 40px;         /* ensure a minimum height so content fits */
+}
+
+/* Adjust the brand name text size / line height so it aligns nicely */
+.custom-navbar .navbar-brand {
+  font-size: 1.25rem;       /* or whatever you prefer, e.g. 1rem, 1.5rem etc */
+  line-height: 40px;        /* match this line-height to the navbar height for vertical centering */
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Optional: adjust logo height so it fits well */
+.custom-navbar .navbar-brand img {
+  height: 50px;             /* adjust as needed */
+  width: auto;
+}
+
+
+
